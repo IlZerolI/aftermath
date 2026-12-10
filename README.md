@@ -56,6 +56,9 @@ Open http://127.0.0.1:5173. The backend seeds the Northfield University demonstr
 cd frontend && npm run build
 ```
 
+GitHub Pages deploys the static frontend from `main`. The FastAPI backend is not
+hosted by Pages, so API-backed features require a separately deployed backend.
+
 ## Configuration
 
 Copy `.env.example` to `.env`. AI is disabled unless `AFTERMATH_AI_API_KEY` is set.
