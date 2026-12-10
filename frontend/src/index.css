@@ -1,0 +1,105 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+  --accent-rgb: 245 165 36;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  background: #0b0c0f;
+  color: #e8eaef;
+  font-family: "Space Grotesk", ui-sans-serif, system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+  background-image:
+    linear-gradient(rgba(255, 255, 255, 0.025) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.025) 1px, transparent 1px);
+  background-size: 40px 40px;
+  background-attachment: fixed;
+}
+
+* {
+  scrollbar-width: thin;
+  scrollbar-color: #23262f transparent;
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-thumb {
+  background: #23262f;
+  border-radius: 0;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+@layer components {
+  .card {
+    @apply relative rounded-md border border-border bg-panel p-5 transition-colors duration-150;
+  }
+  .card:hover {
+    @apply border-borderStrong;
+  }
+  .btn {
+    @apply inline-flex items-center justify-center gap-2 rounded-sm px-3.5 py-2 text-sm font-medium uppercase tracking-wide transition-colors duration-150 focus:outline-none focus:ring-1 focus:ring-accent disabled:cursor-not-allowed disabled:opacity-50;
+  }
+  .btn-primary {
+    @apply btn bg-accent text-black hover:bg-[#ffb84d];
+  }
+  .btn-secondary {
+    @apply btn border border-border bg-elevated text-ink hover:border-borderStrong hover:bg-elevated/80;
+  }
+  .btn-ghost {
+    @apply btn text-muted hover:bg-elevated/60 hover:text-ink;
+  }
+  .btn-danger {
+    @apply btn bg-danger/15 text-danger hover:bg-danger/25;
+  }
+  .input {
+    @apply w-full rounded-sm border border-border bg-surface px-3 py-2 text-sm text-ink placeholder:text-muted focus:border-accent focus:outline-none focus:ring-1 focus:ring-accent/40;
+  }
+  .badge {
+    @apply inline-flex items-center gap-1 rounded-sm border px-2 py-0.5 text-[11px] font-medium uppercase tracking-wider;
+  }
+  .label {
+    @apply text-[11px] font-medium uppercase tracking-[0.2em] text-muted;
+  }
+  .stat-card {
+    @apply rounded-md border border-border bg-panel p-4 transition-colors duration-150;
+  }
+  .stat-card:hover {
+    @apply border-borderStrong;
+  }
+  .grid-bg {
+    background-image:
+      linear-gradient(rgba(255, 255, 255, 0.03) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(255, 255, 255, 0.03) 1px, transparent 1px);
+    background-size: 32px 32px;
+  }
+  .mono {
+    font-family: "JetBrains Mono", ui-monospace, monospace;
+  }
+  .hairline {
+    @apply border-t border-border;
+  }
+  .panel-title {
+    @apply text-[11px] font-semibold uppercase tracking-[0.24em] text-muted;
+  }
+}
+
+@layer utilities {
+  .text-accent-gradient {
+    color: #f5a524;
+  }
+}

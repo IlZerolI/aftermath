@@ -1,0 +1,33 @@
+# Python
+backend/.venv/
+backend/__pycache__/
+backend/.pytest_cache/
+**/__pycache__/
+*.pyc
+
+# Node
+frontend/node_modules/
+frontend/dist/
+frontend/tsconfig.tsbuildinfo
+
+# Environment
+.env
+.env.local
+.env.*.local
+backend/.env
+frontend/.env
+
+# Data
+backend/*.db
+backend/data/
+*.sqlite
+
+# Tooling
+.freebuff/
+.kilo/
+.kilocode/
+*.log
+
+# Misc
+.DS_Store
+Thumbs.db
