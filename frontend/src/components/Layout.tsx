@@ -18,6 +18,7 @@ import {
 } from "lucide-react";
 import { clsx } from "clsx";
 import CommandPalette from "./CommandPalette";
+import BackendStatus from "./BackendStatus";
 
 const nav = [
   { to: "/", label: "Overview", icon: LayoutDashboard },
@@ -83,6 +84,7 @@ export default function Layout() {
 
       <main className="flex-1 overflow-y-auto">
         <div className="mx-auto max-w-7xl px-4 py-6 md:px-8 md:py-8">
+          <BackendStatus />
           <Outlet />
         </div>
       </main>

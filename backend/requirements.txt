@@ -7,3 +7,6 @@ httpx==0.28.1
 psycopg2-binary==2.9.13
 pymysql==1.2.4
 python-multipart==0.0.20
+
+# Testing (development)
+pytest==8.3.4

@@ -155,7 +155,8 @@ Open:
   pass/fail verdicts, evidence packet, background job completion, seeded stress
   test, tenant isolation and role denial.
 - Frontend production build passes.
-- The project has no automated test suite. These checks were manual.
+- Backend automated tests: 14 passed (`pytest -q`).
+- The frontend has no automated tests; checks are manual.
 
 ## Known gaps by acceptance criterion
 

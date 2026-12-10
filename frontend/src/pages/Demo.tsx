@@ -29,6 +29,18 @@ export default function Demo() {
           <Button variant="secondary" onClick={() => setStep((value) => Math.min(STEPS.length - 1, value + 1))} disabled={step === STEPS.length - 1}>Next</Button>
         </div>
       </Card>
+      <Card title="Demo limitations" subtitle="What this static deployment can and cannot do">
+        <ul className="space-y-2 text-sm text-slate-300">
+          <li>This GitHub Pages deployment contains the frontend only. The FastAPI backend is not hosted here, so data-backed screens need a separately running backend.</li>
+          <li>No operational data is fabricated. Empty and error states are shown when the backend is unavailable.</li>
+          <li>Full functionality requires cloning the repository and starting the backend as documented in the README.</li>
+        </ul>
+        <div className="mt-3">
+          <a href="https://github.com/IlZerolI/aftermath" target="_blank" rel="noreferrer" className="text-xs text-accent hover:underline">
+            Open the repository and setup instructions
+          </a>
+        </div>
+      </Card>
     </div>
   );
 }

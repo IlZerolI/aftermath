@@ -596,6 +596,7 @@ def create_change_plan(payload: ChangePlanCreate, db: Session = Depends(get_db))
     plan = CounterfactualPlan(
         workspace_id=workspace.id,
         environment_id=snapshot.environment_id,
+        baseline_run_id=payload.baseline_run_id,
         name=payload.name,
         description=payload.description,
         changes=overlay.get("operations", []),

@@ -60,7 +60,7 @@ app.add_middleware(
     allow_origins=settings.cors_origins,
     allow_credentials=False,
     allow_methods=["GET", "POST", "PATCH", "DELETE", "OPTIONS"],
-    allow_headers=["Content-Type", "Authorization", "X-Request-Id"],
+    allow_headers=["Content-Type", "Authorization", "X-Request-Id", "X-Workspace-Id"],
     max_age=600,
 )
 

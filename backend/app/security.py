@@ -113,6 +113,9 @@ def enforce_role(actor: dict, request: Request) -> None:
     if actor.get("role") in (None, "owner", "local"):
         return
     role = actor.get("role")
+    # Self-service session revocation is allowed for every authenticated role.
+    if request.url.path == "/api/auth/session" and request.method == "DELETE":
+        return
     if role in {"viewer", "auditor"} and request.method not in READ_METHODS:
         raise HTTPException(
             status_code=403,
